@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="El Garibaldi — Stand Up, pizza y los mejores cócteles en Montevideo. Shows todos los fines de semana." />
+  <title>El Garibaldi — Stand Up Bar · Montevideo</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- Textura de ruido ambiental -->
+  <div class="noise-overlay"></div>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="navbar-logo">
+      <span class="logo-main">El Garibaldi</span>
+      <span class="logo-sub">Stand Up · Montevideo</span>
+    </a>
+    <ul class="navbar-links" id="navLinks">
+      <li><a href="index.html" class="active">Inicio</a></li>
+      <li><a href="menu.html">Menú</a></li>
+      <li><a href="eventos.html">Eventos</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="contacto.html" class="btn-reserva">Reservar</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-spotlight"></div>
+    <div class="hero-spotlight hero-spotlight--2"></div>
+    <div class="hero-content">
+      <p class="hero-overline anim-right">📍 Av. Garibaldi 2155, Montevideo</p>
+      <h1 class="anim-up delay-1">
+        EL<br/>
+        <span class="accent">GARIBALDI</span>
+      </h1>
+      <p class="hero-tagline anim-up delay-2">Stand Up · Pizza · Noche</p>
+      <p class="hero-desc anim-up delay-3">
+        Donde la risa, el buen comer y los mejores cócteles<br/>se encuentran en un mismo lugar.
+      </p>
+      <div class="hero-ctas anim-up delay-4">
+        <a href="eventos.html" class="btn btn-primary">Ver Shows</a>
+        <a href="menu.html" class="btn btn-outline">Nuestro Menú</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Deslizá</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════ STRIP DESTACADO ═══════════ -->
+  <div class="strip-highlight">
+    <div class="strip-item">
+      <span class="strip-icon">🎤</span>
+      <span>Stand Up todos los fines de semana</span>
+    </div>
+    <div class="strip-divider"></div>
+    <div class="strip-item">
+      <span class="strip-icon">🍕</span>
+      <span>La mejor pizza de la zona</span>
+    </div>
+    <div class="strip-divider"></div>
+    <div class="strip-item">
+      <span class="strip-icon">🍹</span>
+      <span>Cócteles artesanales</span>
+    </div>
+    <div class="strip-divider"></div>
+    <div class="strip-item">
+      <span class="strip-icon">🔥</span>
+      <span>Chimenea y terraza al aire libre</span>
+    </div>
+  </div>
+
+  <!-- ═══════════ SOBRE NOSOTROS ═══════════ -->
+  <section class="about">
+    <div class="about-grid">
+      <div class="about-text">
+        <div class="section-header">
+          <span class="overline">Sobre El Garibaldi</span>
+          <h2>Un bar que<br/><span class="accent">lo tiene todo</span></h2>
+          <div class="divider"></div>
+          <p>
+            El Garibaldi es más que un bar. Es el lugar donde la comedia se mezcla con la
+            buena comida, los cócteles artesanales y la calidez de un espacio único en Montevideo.
+          </p>
+          <p class="mt-1">
+            Cada fin de semana nuestro escenario cobra vida con los mejores comediantes
+            del país. Entre show y show, disfrutá de nuestras pizzetas, fainá y todo lo que
+            nuestra cocina tiene para ofrecerte.
+          </p>
+        </div>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num accent">100%</span>
+            <span class="stat-label">Risas aseguradas</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num accent">Mar–Dom</span>
+            <span class="stat-label">Abierto hasta las 2 AM</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num accent">Fds</span>
+            <span class="stat-label">Shows en vivo</span>
+          </div>
+        </div>
+        <a href="eventos.html" class="btn btn-primary mt-2">Ver Próximos Shows</a>
+      </div>
+      <div class="about-visual">
+        <!-- Espacio reservado para imagen futura -->
+        <div class="img-placeholder">
+          <div class="placeholder-inner">
+            <span class="placeholder-icon">🎭</span>
+            <span class="placeholder-text">Foto del local</span>
+          </div>
+        </div>
+        <div class="about-badge">
+          <span class="badge-text">Stand Up</span>
+          <span class="badge-sub">en vivo</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SHOWS DESTACADOS ═══════════ -->
+  <section class="shows-preview">
+    <div class="section-header text-center">
+      <span class="overline">Cada Fin de Semana</span>
+      <h2>Shows de <span class="accent">Stand Up</span></h2>
+      <div class="divider" style="margin: 1rem auto;"></div>
+      <p style="max-width:560px; margin: 0 auto;">
+        El escenario está encendido. Risas en vivo, ambiente único y una noche que no vas a querer terminar.
+      </p>
+    </div>
+    <div class="shows-grid">
+      <div class="show-card">
+        <div class="show-day">Viernes</div>
+        <div class="show-info">
+          <h3>Noche de Comedia</h3>
+          <p>Abrí el fin de semana como corresponde. Stand up, cócteles y la mejor pizza.</p>
+          <div class="show-meta">
+            <span>🕗 21:00 hs</span>
+            <span>📍 Sala principal</span>
+          </div>
+        </div>
+        <div class="show-cta">
+          <a href="contacto.html" class="btn btn-outline">Reservar lugar</a>
+        </div>
+      </div>
+      <div class="show-card show-card--featured">
+        <div class="show-badge-featured">Imperdible</div>
+        <div class="show-day">Sábado</div>
+        <div class="show-info">
+          <h3>La Noche Grande</h3>
+          <p>El mejor show de la semana. Artistas confirmados, ambiente electrizante y fiesta hasta tarde.</p>
+          <div class="show-meta">
+            <span>🕗 21:30 hs</span>
+            <span>📍 Sala principal</span>
+          </div>
+        </div>
+        <div class="show-cta">
+          <a href="contacto.html" class="btn btn-primary">Reservar lugar</a>
+        </div>
+      </div>
+      <div class="show-card">
+        <div class="show-day">Domingo</div>
+        <div class="show-info">
+          <h3>Cierre con Todo</h3>
+          <p>La despedida perfecta para el fin de semana. Stand up más relajado y menú completo.</p>
+          <div class="show-meta">
+            <span>🕗 20:00 hs</span>
+            <span>📍 Sala principal</span>
+          </div>
+        </div>
+        <div class="show-cta">
+          <a href="contacto.html" class="btn btn-outline">Reservar lugar</a>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-3">
+      <a href="eventos.html" class="btn btn-primary">Ver Todos los Eventos</a>
+    </div>
+  </section>
+
+  <!-- ═══════════ PROMO MENÚ ═══════════ -->
+  <section class="menu-promo">
+    <div class="menu-promo-grid">
+      <div class="promo-visual">
+        <div class="img-placeholder img-placeholder--dark">
+          <div class="placeholder-inner">
+            <span class="placeholder-icon">🍕</span>
+            <span class="placeholder-text">Foto del menú</span>
+          </div>
+        </div>
+      </div>
+      <div class="promo-content">
+        <span class="overline">Nuestra Cocina</span>
+        <h2>Pizza, fainá y<br/><span class="accent">mucho más</span></h2>
+        <div class="divider"></div>
+        <p>
+          Especialistas en pizza desde siempre. Pizzetas artesanales, fainá casero,
+          sándwiches, milanesas, chivitos y hamburguesas. Todo pensado para acompañar
+          la noche perfecta.
+        </p>
+        <div class="promo-highlight mt-2">
+          <div class="promo-tag">Promo del día</div>
+          <div class="promo-desc">
+            <strong>Pizeta + 2 Fainas</strong>
+            <span class="promo-price">$270</span>
+          </div>
+        </div>
+        <a href="menu.html" class="btn btn-primary mt-2">Ver Menú Completo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SERVICIOS ═══════════ -->
+  <section class="servicios">
+    <div class="section-header text-center">
+      <span class="overline">Lo que nos hace únicos</span>
+      <h2>Todo en un <span class="accent">solo lugar</span></h2>
+    </div>
+    <div class="grid-3">
+      <div class="card servicio-card">
+        <div class="servicio-icon">🎤</div>
+        <h4>Stand Up en Vivo</h4>
+        <p>Los mejores comediantes del Uruguay suben a nuestro escenario cada fin de semana.</p>
+      </div>
+      <div class="card servicio-card">
+        <div class="servicio-icon">🍕</div>
+        <h4>Pizza Artesanal</h4>
+        <p>Especialidad de la casa. Pizzetas, fainá y todo el menú para acompañar la noche.</p>
+      </div>
+      <div class="card servicio-card">
+        <div class="servicio-icon">🍹</div>
+        <h4>Cócteles Premium</h4>
+        <p>Tragos artesanales preparados con amor. La bebida perfecta para cada momento.</p>
+      </div>
+      <div class="card servicio-card">
+        <div class="servicio-icon">🌿</div>
+        <h4>Terraza al Aire Libre</h4>
+        <p>Asientos al exterior para disfrutar las noches de verano con el mejor ambiente.</p>
+      </div>
+      <div class="card servicio-card">
+        <div class="servicio-icon">🔥</div>
+        <h4>Chimenea Interior</h4>
+        <p>El calor del fuego para las noches frías. Ambiente acogedor y único en Montevideo.</p>
+      </div>
+      <div class="card servicio-card">
+        <div class="servicio-icon">📍</div>
+        <h4>Ubicación Central</h4>
+        <p>En plena Av. Garibaldi 2155. Fácil acceso y estacionamiento en la zona.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CTA FINAL ═══════════ -->
+  <section class="cta-section">
+    <div class="cta-content">
+      <p class="subtitle">¿Qué estás esperando?</p>
+      <h2>Reservá tu lugar<br/>para el próximo <span class="accent">show</span></h2>
+      <p>Viernes, sábados y domingos. Lugares limitados. No te quedes afuera.</p>
+      <div class="cta-btns mt-3">
+        <a href="https://wa.me/59899702061" class="btn btn-whatsapp" target="_blank">
+          💬 WhatsApp
+        </a>
+        <a href="contacto.html" class="btn btn-outline">Ver Contacto</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-main">El Garibaldi</div>
+        <div class="logo-tagline">Stand Up · Pizza · Bar — Montevideo</div>
+        <p>El lugar donde la comedia, la buena comida y los mejores cócteles se encuentran. 100% risas aseguradas.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="eventos.html">Eventos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <div class="info-item"><span class="icon">📍</span><span>Av. Gral. José Garibaldi 2155, Montevideo</span></div>
+        <div class="info-item"><span class="icon">📞</span><span>097 064 786</span></div>
+        <div class="info-item"><span class="icon">💬</span><span>099 702 061</span></div>
+        <div class="info-item"><span class="icon">📸</span><a href="https://www.instagram.com/elgaribaldibar/" target="_blank" style="color:var(--gris-texto);">@elgaribaldibar</a></div>
+        <div class="info-item"><span class="icon">🕗</span><span>Mar–Dom: 20:00 – 02:00</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 El Garibaldi. Todos los derechos reservados.</p>
+      <div class="redes">
+        <a href="https://www.instagram.com/elgaribaldibar/" target="_blank">Instagram</a>
+        <a href="https://wa.me/59899702061" target="_blank">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Navbar scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // Menú mobile
+    function toggleMenu() {
+      const links = document.getElementById('navLinks');
+      const ham   = document.getElementById('hamburger');
+      links.classList.toggle('open');
+      ham.classList.toggle('open');
+    }
+  </script>
+</body>
+</html>

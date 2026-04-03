@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Menú completo de El Garibaldi — Pizzetas, fainá, milanesas, chivitos, hamburguesas y más." />
+  <title>Menú — El Garibaldi Stand Up Bar</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="menu.css" />
+</head>
+<body>
+
+  <div class="noise-overlay"></div>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="navbar-logo">
+      <span class="logo-main">El Garibaldi</span>
+      <span class="logo-sub">Stand Up · Montevideo</span>
+    </a>
+    <ul class="navbar-links" id="navLinks">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="menu.html" class="active">Menú</a></li>
+      <li><a href="eventos.html">Eventos</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="contacto.html" class="btn-reserva">Reservar</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ═══════════ PAGE HEADER ═══════════ -->
+  <div class="page-header">
+    <div class="page-header-bg"></div>
+    <div class="page-header-content">
+      <span class="overline anim-right">Lo que cocinamos</span>
+      <h1 class="anim-up delay-1">NUESTRO<br/><span class="accent">MENÚ</span></h1>
+      <p class="anim-up delay-2">Pizza artesanal, fainá, milanesas y más.<br/>Todo pensado para la mejor noche.</p>
+    </div>
+  </div>
+
+  <!-- ═══════════ PROMO DESTACADA ═══════════ -->
+  <section class="promo-section">
+    <div class="promo-grande">
+      <div class="promo-grande-icon">⭐</div>
+      <div class="promo-grande-info">
+        <span class="promo-label">Promo Especial</span>
+        <h3>Gran Promo: Pizeta + 2 Fainas</h3>
+        <p>La combinación perfecta para empezar la noche. Nuestra pizzeta favorita con dos fainas incluidas.</p>
+      </div>
+      <div class="promo-grande-precio">
+        <span class="precio-label">SOLO</span>
+        <span class="precio-monto">$270</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ MENÚ PRINCIPAL ═══════════ -->
+  <section class="menu-section">
+    <div class="menu-filtros">
+      <button class="filtro-btn active" onclick="filtrarMenu('todo', this)">Todo</button>
+      <button class="filtro-btn" onclick="filtrarMenu('pizzetas', this)">Pizzetas</button>
+      <button class="filtro-btn" onclick="filtrarMenu('faina', this)">Fainá</button>
+      <button class="filtro-btn" onclick="filtrarMenu('sandwiches', this)">Sándwiches</button>
+      <button class="filtro-btn" onclick="filtrarMenu('milanesas', this)">Milanesas</button>
+      <button class="filtro-btn" onclick="filtrarMenu('chivitos', this)">Chivitos</button>
+      <button class="filtro-btn" onclick="filtrarMenu('hamburguesas', this)">Hamburguesas</button>
+      <button class="filtro-btn" onclick="filtrarMenu('extras', this)">Extras</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid">
+
+      <!-- PIZZETAS -->
+      <div class="menu-categoria" data-categoria="pizzetas">
+        <div class="categoria-header">
+          <span class="categoria-icon">🍕</span>
+          <div>
+            <h2>Pizzetas</h2>
+            <p class="categoria-desc">Artesanales, crocantes y con los mejores ingredientes</p>
+          </div>
+        </div>
+        <div class="items-list">
+          <div class="menu-item">
+            <div class="item-info">
+              <span class="item-nombre">Pizzeta con dos gustos</span>
+              <span class="item-desc">Elegí tus dos sabores favoritos</span>
+            </div>
+            <span class="item-precio">$504</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <span class="item-nombre">Pizzeta con gusto</span>
+              <span class="item-desc">Un gusto a elección</span>
+            </div>
+            <span class="item-precio">$477</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <span class="item-nombre">Pizzeta muzza</span>
+              <span class="item-desc">Clásica con mozzarella</span>
+            </div>
+            <span class="item-precio">$387</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAINÁ -->
+      <div class="menu-categoria" data-categoria="faina">
+        <div class="categoria-header">
+          <span class="categoria-icon">🟡</span>
+          <div>
+            <h2>Fainá</h2>
+            <p class="categoria-desc">El clásico uruguayo, recién hecho</p>
+          </div>
+        </div>
+        <div class="items-list">
+          <div class="menu-item">
+            <div class="item-info">
+              <span class="item-nombre">Fainá común</span>
+              <span class="item-desc">La receta original</span>
+            </div>
+            <span class="item-precio">$153</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <span class="item-nombre">Fainá con muzza</span>
+              <span class="item-desc">Con mozzarella fundida</span>
+            </div>
+            <span class="item-precio">$243</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SÁNDWICHES -->
+      <div class="menu-categoria" data-categoria="sandwiches">
+        <div class="categoria-header">
+          <span class="categoria-icon">🥪</span>
+          <div>
+            <h2>Sándwiches</h2>
+            <p class="categoria-desc">Calientes, abundantes y bien condimentados</p>
+          </div>
+        </div>
+        <div class="items-list">
+          <div class="menu-item">
+            <div class="item-info">
+              <span class="item-nombre">Sándwich caliente napolitano</span>
+              <span class="item-desc">Con tomate y aceitunas</span>
+            </div>
+            <span class="item-precio">$450</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <span class="item-nombre">Sándwich caliente con muzza</span>
+              <span class="item-desc">Con mozzarella gratinada</span>
+            </div>
+            <span class="item-precio">$378</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- MILANESAS -->
+      <div class="menu-categoria" data-categoria="milanesas">
+        <div class="categoria-header">
+          <span class="categoria-icon">🍖</span>
+          <div>
+            <h2>Milanesas</h2>
+            <p class="categoria-desc">Crocantes por fuera, tiernas por dentro</p>
+          </div>
+        </div>
+        <div class="items-list">
+          <div class="menu-item">
+            <div class="item-info">
+              <span class="item-nombre">Milanesa napolitana</span>
+              <span class="item-desc">Con salsa, jamón y queso</span>
+            </div>
+            <span class="item-precio">$504</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <span class="item-nombre">Milanesa con fritas</span>
+              <span class="item-desc">Acompañada de papas fritas</span>
+            </div>
+            <span class="item-precio">$315</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CHIVITOS -->
+      <div class="menu-categoria" data-categoria="chivitos">
+        <div class="categoria-header">
+          <span class="categoria-icon">🥩</span>
+          <div>
+            <h2>Chivitos</h2>
+            <p class="categoria-desc">El rey de la gastronomía uruguaya</p>
+          </div>
+        </div>
+        <div class="items-list">
+          <div class="menu-item">
+            <div class="item-info">
+              <span class="item-nombre">Chivito al pan</span>
+              <span class="item-desc">Con todos sus ingredientes</span>
+            </div>
+            <span class="item-precio">$511</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <span class="item-nombre">Chivito al plato</span>
+              <span class="item-desc">Versión plato completo</span>
+            </div>
+            <span class="item-precio">$495</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- HAMBURGUESAS -->
+      <div class="menu-categoria" data-categoria="hamburguesas">
+        <div class="categoria-header">
+          <span class="categoria-icon">🍔</span>
+          <div>
+            <h2>Hamburguesas</h2>
+            <p class="categoria-desc">De carne fresca, a tu gusto</p>
+          </div>
+        </div>
+        <div class="items-list">
+          <div class="menu-item">
+            <div class="item-info">
+              <span class="item-nombre">Hamburguesa común</span>
+              <span class="item-desc">Con lechuga, tomate y papas</span>
+            </div>
+            <span class="item-precio">$230</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <span class="item-nombre">Hamburguesa completa</span>
+              <span class="item-desc">Con todo los ingredientes</span>
+            </div>
+            <span class="item-precio">$302</span>
+          </div>
+          <div class="menu-item menu-item--veggie">
+            <div class="item-info">
+              <span class="item-nombre">
+                Hamburguesa vegetariana
+                <span class="veggie-badge">🌱 Veggie</span>
+              </span>
+              <span class="item-desc">De legumbres, igual de rica</span>
+            </div>
+            <span class="item-precio">$234</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- EXTRAS -->
+      <div class="menu-categoria menu-categoria--full" data-categoria="extras">
+        <div class="categoria-header">
+          <span class="categoria-icon">✨</span>
+          <div>
+            <h2>Combos y Extras</h2>
+            <p class="categoria-desc">Para los que quieren más</p>
+          </div>
+        </div>
+        <div class="items-list items-list--2col">
+          <div class="menu-item menu-item--extra">
+            <div class="item-info">
+              <span class="item-nombre">2 Milanesas napolitanas + fritas</span>
+              <span class="item-desc">Para compartir o para uno con mucha hambre</span>
+            </div>
+            <span class="item-precio">$760</span>
+          </div>
+          <div class="menu-item menu-item--extra">
+            <div class="item-info">
+              <span class="item-nombre">2 Pizzas con gusto</span>
+              <span class="item-desc">Dos pizzas, cada una con el gusto a elección</span>
+            </div>
+            <span class="item-precio">$900</span>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /menu-grid -->
+  </section>
+
+  <!-- ═══════════ CTA ═══════════ -->
+  <section class="menu-cta">
+    <div class="text-center">
+      <p class="subtitle">¿Querés reservar una mesa?</p>
+      <h2>Pedidos y reservas<br/><span class="accent">al instante</span></h2>
+      <div class="cta-btns mt-3">
+        <a href="https://wa.me/59899702061" class="btn btn-whatsapp" target="_blank">
+          💬 WhatsApp
+        </a>
+        <a href="tel:097064786" class="btn btn-outline">📞 Llamar</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-main">El Garibaldi</div>
+        <div class="logo-tagline">Stand Up · Pizza · Bar — Montevideo</div>
+        <p>El lugar donde la comedia, la buena comida y los mejores cócteles se encuentran. 100% risas aseguradas.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="eventos.html">Eventos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <div class="info-item"><span class="icon">📍</span><span>Av. Gral. José Garibaldi 2155</span></div>
+        <div class="info-item"><span class="icon">📞</span><span>097 064 786</span></div>
+        <div class="info-item"><span class="icon">💬</span><span>099 702 061</span></div>
+        <div class="info-item"><span class="icon">🕗</span><span>Mar–Dom: 20:00 – 02:00</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 El Garibaldi. Todos los derechos reservados.</p>
+      <div class="redes">
+        <a href="https://www.instagram.com/elgaribaldibar/" target="_blank">Instagram</a>
+        <a href="https://wa.me/59899702061" target="_blank">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    function toggleMenu() {
+      const links = document.getElementById('navLinks');
+      links.classList.toggle('open');
+    }
+
+    function filtrarMenu(categoria, btn) {
+      // Actualizar botones activos
+      document.querySelectorAll('.filtro-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      // Mostrar/ocultar categorías
+      const categorias = document.querySelectorAll('.menu-categoria');
+      categorias.forEach(cat => {
+        if (categoria === 'todo' || cat.dataset.categoria === categoria) {
+          cat.style.display = '';
+          cat.style.animation = 'fadeUp 0.4s ease forwards';
+        } else {
+          cat.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

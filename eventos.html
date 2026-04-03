@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shows de Stand Up en El Garibaldi — Todos los fines de semana en Montevideo." />
+  <title>Eventos — El Garibaldi Stand Up Bar</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="eventos.css" />
+</head>
+<body>
+
+  <div class="noise-overlay"></div>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="navbar-logo">
+      <span class="logo-main">El Garibaldi</span>
+      <span class="logo-sub">Stand Up · Montevideo</span>
+    </a>
+    <ul class="navbar-links" id="navLinks">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="menu.html">Menú</a></li>
+      <li><a href="eventos.html" class="active">Eventos</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="contacto.html" class="btn-reserva">Reservar</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ═══════════ HERO EVENTOS ═══════════ -->
+  <section class="eventos-hero">
+    <div class="spotlight-1"></div>
+    <div class="spotlight-2"></div>
+    <div class="eventos-hero-content">
+      <span class="overline anim-right">En vivo · Todos los fines de semana</span>
+      <h1 class="anim-up delay-1">
+        STAND<br/>
+        <span class="accent">UP</span><br/>
+        EN VIVO
+      </h1>
+      <p class="eventos-hero-desc anim-up delay-2">
+        Los mejores comediantes del Uruguay en nuestro escenario.<br/>
+        Risas aseguradas, noche asegurada.
+      </p>
+      <a href="contacto.html" class="btn btn-primary anim-up delay-3">Reservar Mesa</a>
+    </div>
+    <div class="eventos-hero-mic">🎤</div>
+  </section>
+
+  <!-- ═══════════ INFO SHOWS ═══════════ -->
+  <div class="shows-info-strip">
+    <div class="info-pill">
+      <span class="pill-label">Días</span>
+      <span class="pill-value">Viernes · Sábado · Domingo</span>
+    </div>
+    <div class="info-pill">
+      <span class="pill-label">Horario</span>
+      <span class="pill-value">Desde las 21:00 hs</span>
+    </div>
+    <div class="info-pill">
+      <span class="pill-label">Lugar</span>
+      <span class="pill-value">Av. Garibaldi 2155, Mvd</span>
+    </div>
+    <div class="info-pill">
+      <span class="pill-label">Reservas</span>
+      <span class="pill-value">099 702 061</span>
+    </div>
+  </div>
+
+  <!-- ═══════════ SOBRE LOS SHOWS ═══════════ -->
+  <section class="sobre-shows">
+    <div class="sobre-shows-grid">
+      <div class="sobre-text">
+        <span class="overline">¿Cómo funcionan los shows?</span>
+        <h2>Una noche que<br/><span class="accent">no olvidarás</span></h2>
+        <div class="divider"></div>
+        <p>
+          Cada fin de semana abrimos el escenario para que los mejores comediantes
+          del Uruguay te hagan reír hasta las lágrimas. El formato es íntimo: pocas
+          mesas, mucha energía y un ambiente que solo El Garibaldi puede ofrecer.
+        </p>
+        <p class="mt-1">
+          Mientras disfrutás del show, nuestro equipo está disponible para traerte
+          la mejor pizza, un cóctel artesanal o lo que se te antoje del menú.
+          La experiencia completa en un solo lugar.
+        </p>
+        <div class="show-features mt-2">
+          <div class="feature-item">
+            <span class="feature-icon">🎭</span>
+            <div>
+              <strong>Formato íntimo</strong>
+              <span>Pocas mesas, máxima conexión</span>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">🍕</span>
+            <div>
+              <strong>Servicio durante el show</strong>
+              <span>Comida y bebidas sin cortes</span>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">🎤</span>
+            <div>
+              <strong>Artistas nacionales</strong>
+              <span>Lo mejor del stand up uruguayo</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="sobre-visual">
+        <div class="img-placeholder" style="aspect-ratio: 3/4;">
+          <div class="placeholder-inner">
+            <span class="placeholder-icon">🎤</span>
+            <span class="placeholder-text">Foto del escenario</span>
+          </div>
+        </div>
+        <div class="visual-quote">
+          <blockquote>"100% risas aseguradas"</blockquote>
+          <cite>— El Garibaldi</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ PRÓXIMOS EVENTOS ═══════════ -->
+  <section class="proximos-eventos">
+    <div class="section-header">
+      <span class="overline">Agenda</span>
+      <h2>Próximos <span class="accent">Shows</span></h2>
+      <div class="divider"></div>
+      <p>Reservá tu lugar con anticipación. Los lugares son limitados y se agotan rápido.</p>
+    </div>
+
+    <div class="eventos-lista">
+      <!-- Evento 1 -->
+      <div class="evento-card evento-card--featured">
+        <div class="evento-fecha">
+          <span class="evento-dia">Vie</span>
+          <span class="evento-num">—</span>
+          <span class="evento-mes">Cada viernes</span>
+        </div>
+        <div class="evento-info">
+          <span class="evento-tag">Regular</span>
+          <h3>Noche de Comedia</h3>
+          <p>Arrancá el fin de semana con risas. Stand up en vivo con artistas emergentes y consagrados del Uruguay.</p>
+          <div class="evento-detalles">
+            <span>🕗 21:00 hs</span>
+            <span>📍 Sala principal</span>
+            <span>🎫 Lugares limitados</span>
+          </div>
+        </div>
+        <div class="evento-cta">
+          <a href="contacto.html" class="btn btn-primary">Reservar</a>
+        </div>
+      </div>
+
+      <!-- Evento 2 -->
+      <div class="evento-card evento-card--highlight">
+        <div class="evento-badge">⭐ Imperdible</div>
+        <div class="evento-fecha">
+          <span class="evento-dia">Sáb</span>
+          <span class="evento-num">—</span>
+          <span class="evento-mes">Cada sábado</span>
+        </div>
+        <div class="evento-info">
+          <span class="evento-tag evento-tag--hot">Sold Out rápido</span>
+          <h3>La Noche Grande</h3>
+          <p>El show estrella de la semana. Los mejores artistas, más energía y la noche más larga de El Garibaldi.</p>
+          <div class="evento-detalles">
+            <span>🕗 21:30 hs</span>
+            <span>📍 Sala principal</span>
+            <span>🎫 Lugares muy limitados</span>
+          </div>
+        </div>
+        <div class="evento-cta">
+          <a href="contacto.html" class="btn btn-primary">Reservar</a>
+        </div>
+      </div>
+
+      <!-- Evento 3 -->
+      <div class="evento-card">
+        <div class="evento-fecha">
+          <span class="evento-dia">Dom</span>
+          <span class="evento-num">—</span>
+          <span class="evento-mes">Cada domingo</span>
+        </div>
+        <div class="evento-info">
+          <span class="evento-tag">Relajado</span>
+          <h3>Cierre de Semana</h3>
+          <p>El cierre perfecto. Un show más íntimo y tranquilo para cerrar el fin de semana con buenas risas.</p>
+          <div class="evento-detalles">
+            <span>🕗 20:00 hs</span>
+            <span>📍 Sala principal</span>
+            <span>🎫 Lugares disponibles</span>
+          </div>
+        </div>
+        <div class="evento-cta">
+          <a href="contacto.html" class="btn btn-outline">Reservar</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Espacio futuro eventos especiales -->
+    <div class="eventos-especiales">
+      <div class="section-header mt-3">
+        <span class="overline">Próximamente</span>
+        <h2>Eventos <span class="accent">Especiales</span></h2>
+        <div class="divider"></div>
+      </div>
+      <div class="proximamente-placeholder">
+        <div class="prox-icon">📅</div>
+        <h3>Próximamente anunciamos</h3>
+        <p>Seguinos en Instagram para ser el primero en enterarte de los shows especiales, eventos temáticos y artistas invitados.</p>
+        <a href="https://www.instagram.com/elgaribaldibar/" class="btn btn-primary mt-2" target="_blank">
+          📸 Seguir en Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CTA ═══════════ -->
+  <section class="eventos-cta">
+    <div class="text-center">
+      <p class="subtitle">¿Querés asegurarte el lugar?</p>
+      <h2>Reservá ahora<br/><span class="accent">antes de que se agoten</span></h2>
+      <p>Los sábados siempre se llenan. No te arriesgues.</p>
+      <div class="cta-btns mt-3">
+        <a href="https://wa.me/59899702061" class="btn btn-whatsapp" target="_blank">
+          💬 WhatsApp · 099 702 061
+        </a>
+        <a href="tel:097064786" class="btn btn-outline">📞 097 064 786</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-main">El Garibaldi</div>
+        <div class="logo-tagline">Stand Up · Pizza · Bar — Montevideo</div>
+        <p>El lugar donde la comedia, la buena comida y los mejores cócteles se encuentran. 100% risas aseguradas.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="eventos.html">Eventos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <div class="info-item"><span class="icon">📍</span><span>Av. Gral. José Garibaldi 2155</span></div>
+        <div class="info-item"><span class="icon">📞</span><span>097 064 786</span></div>
+        <div class="info-item"><span class="icon">💬</span><span>099 702 061</span></div>
+        <div class="info-item"><span class="icon">🕗</span><span>Mar–Dom: 20:00 – 02:00</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 El Garibaldi. Todos los derechos reservados.</p>
+      <div class="redes">
+        <a href="https://www.instagram.com/elgaribaldibar/" target="_blank">Instagram</a>
+        <a href="https://wa.me/59899702061" target="_blank">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    function toggleMenu() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>

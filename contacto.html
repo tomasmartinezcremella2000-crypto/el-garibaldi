@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contacto y reservas — El Garibaldi Stand Up Bar, Montevideo." />
+  <title>Contacto — El Garibaldi Stand Up Bar</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="contacto.css" />
+</head>
+<body>
+
+  <div class="noise-overlay"></div>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="navbar-logo">
+      <span class="logo-main">El Garibaldi</span>
+      <span class="logo-sub">Stand Up · Montevideo</span>
+    </a>
+    <ul class="navbar-links" id="navLinks">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="menu.html">Menú</a></li>
+      <li><a href="eventos.html">Eventos</a></li>
+      <li><a href="contacto.html" class="active">Contacto</a></li>
+      <li><a href="contacto.html" class="btn-reserva">Reservar</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ═══════════ PAGE HEADER ═══════════ -->
+  <div class="page-header contacto-header">
+    <div class="page-header-bg"></div>
+    <div class="page-header-content">
+      <span class="overline anim-right">Estamos para vos</span>
+      <h1 class="anim-up delay-1">
+        CONTACTO<br/>
+        <span class="accent">Y RESERVAS</span>
+      </h1>
+      <p class="anim-up delay-2">Reservá tu mesa, pedí info sobre shows o simplemente saludá. Respondemos rápido.</p>
+    </div>
+  </div>
+
+  <!-- ═══════════ CONTACTO PRINCIPAL ═══════════ -->
+  <section class="contacto-section">
+    <div class="contacto-grid">
+
+      <!-- Info de contacto -->
+      <div class="contacto-info">
+        <div class="section-header">
+          <span class="overline">Cómo llegarnos</span>
+          <h2>Hablá<br/><span class="accent">con nosotros</span></h2>
+          <div class="divider"></div>
+        </div>
+
+        <!-- WhatsApp destacado -->
+        <div class="whatsapp-cta">
+          <div class="wa-icon">💬</div>
+          <div class="wa-info">
+            <span class="wa-label">WhatsApp · Reservas</span>
+            <span class="wa-num">099 702 061</span>
+            <span class="wa-hint">Respondemos en minutos</span>
+          </div>
+          <a href="https://wa.me/59899702061?text=Hola!%20Quiero%20reservar%20una%20mesa%20en%20El%20Garibaldi%20para%20el%20show%20del%20fin%20de%20semana."
+             class="btn btn-whatsapp"
+             target="_blank">
+            Escribir ahora
+          </a>
+        </div>
+
+        <!-- Datos de contacto -->
+        <div class="datos-grid">
+          <div class="dato-card">
+            <span class="dato-icon">📞</span>
+            <div class="dato-info">
+              <span class="dato-label">Pedidos</span>
+              <a href="tel:097064786" class="dato-valor">097 064 786</a>
+            </div>
+          </div>
+          <div class="dato-card">
+            <span class="dato-icon">📱</span>
+            <div class="dato-info">
+              <span class="dato-label">Reservas</span>
+              <a href="tel:097064786" class="dato-valor">097 064 786</a>
+            </div>
+          </div>
+          <div class="dato-card">
+            <span class="dato-icon">📸</span>
+            <div class="dato-info">
+              <span class="dato-label">Instagram</span>
+              <a href="https://www.instagram.com/elgaribaldibar/" target="_blank" class="dato-valor">@elgaribaldibar</a>
+            </div>
+          </div>
+          <div class="dato-card">
+            <span class="dato-icon">📍</span>
+            <div class="dato-info">
+              <span class="dato-label">Dirección</span>
+              <span class="dato-valor">Av. Gral. José Garibaldi 2155</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Horarios -->
+        <div class="horarios-card">
+          <div class="horarios-header">
+            <span class="dato-icon">🕗</span>
+            <h4>Horarios de Atención</h4>
+          </div>
+          <div class="horarios-lista">
+            <div class="horario-row horario-cerrado">
+              <span class="horario-dia">Lunes</span>
+              <span class="horario-horas">Cerrado</span>
+            </div>
+            <div class="horario-row">
+              <span class="horario-dia">Martes</span>
+              <span class="horario-horas">20:00 – 02:00</span>
+            </div>
+            <div class="horario-row">
+              <span class="horario-dia">Miércoles</span>
+              <span class="horario-horas">20:00 – 02:00</span>
+            </div>
+            <div class="horario-row">
+              <span class="horario-dia">Jueves</span>
+              <span class="horario-horas">20:00 – 02:00</span>
+            </div>
+            <div class="horario-row horario-especial">
+              <span class="horario-dia">Viernes 🎤</span>
+              <span class="horario-horas">20:00 – 02:00</span>
+            </div>
+            <div class="horario-row horario-especial">
+              <span class="horario-dia">Sábado 🎤</span>
+              <span class="horario-horas">20:00 – 02:00</span>
+            </div>
+            <div class="horario-row horario-especial">
+              <span class="horario-dia">Domingo 🎤</span>
+              <span class="horario-horas">20:00 – 02:00</span>
+            </div>
+          </div>
+          <p class="horarios-nota">🎤 = Shows de Stand Up en vivo</p>
+        </div>
+
+      </div>
+
+      <!-- Panel lateral: Servicios + Mapa placeholder -->
+      <div class="contacto-lateral">
+
+        <!-- Mapa placeholder -->
+        <div class="mapa-placeholder">
+          <div class="mapa-pin">📍</div>
+          <div class="mapa-info">
+            <strong>El Garibaldi</strong>
+            <span>Av. Gral. José Garibaldi 2155</span>
+            <span>Montevideo, Uruguay</span>
+            <a href="https://maps.google.com/?q=Av.+Gral.+Jose+Garibaldi+2155+Montevideo"
+               class="btn btn-outline mt-2"
+               target="_blank"
+               style="display:inline-flex;">
+              Ver en Google Maps
+            </a>
+          </div>
+        </div>
+
+        <!-- Servicios disponibles -->
+        <div class="servicios-card">
+          <h4>Servicios disponibles</h4>
+          <div class="servicios-lista">
+            <div class="servicio-row">
+              <span class="servicio-check">✓</span>
+              <span>Asientos al aire libre</span>
+            </div>
+            <div class="servicio-row">
+              <span class="servicio-check">✓</span>
+              <span>Chimenea interior</span>
+            </div>
+            <div class="servicio-row">
+              <span class="servicio-check">✓</span>
+              <span>Cócteles artesanales</span>
+            </div>
+            <div class="servicio-row">
+              <span class="servicio-check">✓</span>
+              <span>Stand Up en vivo (Vie–Dom)</span>
+            </div>
+            <div class="servicio-row">
+              <span class="servicio-check">✓</span>
+              <span>Menú completo de cocina</span>
+            </div>
+            <div class="servicio-row">
+              <span class="servicio-check">✓</span>
+              <span>Reservas por WhatsApp</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Redes sociales -->
+        <div class="redes-card">
+          <h4>Seguinos</h4>
+          <a href="https://www.instagram.com/elgaribaldibar/" target="_blank" class="red-social-btn">
+            <span class="red-icon">📸</span>
+            <div>
+              <strong>Instagram</strong>
+              <span>@elgaribaldibar</span>
+            </div>
+            <span class="red-arrow">→</span>
+          </a>
+          <a href="https://wa.me/59899702061" target="_blank" class="red-social-btn red-social-btn--wa">
+            <span class="red-icon">💬</span>
+            <div>
+              <strong>WhatsApp</strong>
+              <span>099 702 061</span>
+            </div>
+            <span class="red-arrow">→</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ MENSAJE FINAL ═══════════ -->
+  <section class="mensaje-final">
+    <div class="text-center">
+      <div class="mensaje-icon">🎤</div>
+      <h2>Te esperamos<br/><span class="accent">este fin de semana</span></h2>
+      <p>Av. Gral. José Garibaldi 2155, Montevideo · Mar a Dom, 20:00 – 02:00</p>
+      <a href="https://wa.me/59899702061?text=Hola!%20Quiero%20reservar%20una%20mesa."
+         class="btn btn-whatsapp mt-3"
+         target="_blank">
+        💬 Reservar por WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-main">El Garibaldi</div>
+        <div class="logo-tagline">Stand Up · Pizza · Bar — Montevideo</div>
+        <p>El lugar donde la comedia, la buena comida y los mejores cócteles se encuentran. 100% risas aseguradas.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="eventos.html">Eventos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <div class="info-item"><span class="icon">📍</span><span>Av. Gral. José Garibaldi 2155</span></div>
+        <div class="info-item"><span class="icon">📞</span><span>097 064 786</span></div>
+        <div class="info-item"><span class="icon">💬</span><span>099 702 061</span></div>
+        <div class="info-item"><span class="icon">🕗</span><span>Mar–Dom: 20:00 – 02:00</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 El Garibaldi. Todos los derechos reservados.</p>
+      <div class="redes">
+        <a href="https://www.instagram.com/elgaribaldibar/" target="_blank">Instagram</a>
+        <a href="https://wa.me/59899702061" target="_blank">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    function toggleMenu() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>
